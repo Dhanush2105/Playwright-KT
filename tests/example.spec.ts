@@ -1,10 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { userInfo } from 'node:os';
-import { chromium, devices } from '@playwright/test';
-test('has titl2e', async ({  }) => {
-
-  const browser = await chromium.launch({
-    headless: false,
+import { chromium, devices } from '@playwright/test';\headless: false,
   });
 
   const context = await browser.newContext({
